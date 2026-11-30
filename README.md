@@ -1,6 +1,6 @@
 # ScreenToDesktop
 
-Hiển thị và điều khiển điện thoại Android ngay trên trình duyệt (tương tự Vysor), tự host được: chạy trên máy cá nhân hoặc deploy lên máy chủ riêng.
+Hiển thị và điều khiển điện thoại Android ngay trên trình duyệt (tương tự Vysor), tự host được: chạy trên máy cá nhân hoặc deploy lên máy chủ riêng. test
 
 **Dùng thử ngay (chế độ WebUSB, Chrome/Edge):** https://zionnocyper.github.io/screentodesktop/ — cắm điện thoại vào máy tính, bấm *Thêm thiết bị USB*.
 
